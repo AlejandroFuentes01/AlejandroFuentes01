@@ -7,13 +7,19 @@
 
 <br><br>
 
+<sub>技術 · stack</sub>
+
 <code>Flutter</code> · <code>Dart</code> · <code>TypeScript</code> · <code>Astro</code> · <code>React</code>
 
 <br>
 
+<sub>作品 · work</sub>
+
 <a href="https://github.com/AlejandroFuentes01/zenith-page"><b>zenith-page</b></a> — Astro + Tailwind site for a digital studio, in English and Spanish · <a href="https://zenithdev8.com">live</a>
 
 <br>
+
+<sub>連絡 · contact</sub>
 
 <a href="https://www.linkedin.com/in/jesús-alejandro-fuentes-virgen-06a885329">LinkedIn</a>
 
