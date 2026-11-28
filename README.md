@@ -1,6 +1,27 @@
-<h1 align="center">Hi 👋, I'm Alejandro Fuentes</h1>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=alejandrofuentes01" alt="alejandrofuentes01" /></a> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="480" alt="Alejandro Fuentes — mobile & web developer">
+</picture>
 
-<img src="https://raw.githubusercontent.com/alejandrofuentes01/alejandrofuentes01/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+<br><br>
 
+<code>Flutter</code> · <code>Dart</code> · <code>TypeScript</code> · <code>Astro</code> · <code>React</code>
+
+<br>
+
+<a href="https://github.com/AlejandroFuentes01/zenith-page"><b>zenith-page</b></a> — Astro + Tailwind site for a digital studio, in English and Spanish · <a href="https://zenithdev8.com">live</a>
+
+<br>
+
+<a href="https://www.linkedin.com/in/jesús-alejandro-fuentes-virgen-06a885329">LinkedIn</a>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejandroFuentes01/AlejandroFuentes01/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/AlejandroFuentes01/AlejandroFuentes01/output/snake-light.svg" alt="Contribution graph being eaten by a snake">
+</picture>
+
+</div>
